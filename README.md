@@ -25,6 +25,8 @@ I judged each reply to the 10 test emails against its correct answer.
 | My manager's | 1 of 10 | 71 |
 | My best (6 tries) | 10 of 10 | 293 |
 
+![Bar chart: my manager's prompt got 1 of 10 emails right, my best prompt got 10 of 10](images/prompt_score.png)
+
 My prompt got **9 more emails right** than my manager's. The challenges used my prompt.
 
 My prompt:
@@ -48,6 +50,8 @@ Reply in 3 sentences or fewer.
 | Spanish | 5 | 345.2 | 36.4 | $5.272 |
 | Hindi | 5 | 393.0 | 144.8 | $11.170 |
 
+![Bar chart of cost per 1,000 emails: English $4.69, Spanish $5.27, Hindi $11.17](images/language_cost.png)
+
 Assumed prices per million tokens are $10 input and $50 output, without prompt caching. I used 10 English emails for the baseline and 5 matched cases for each new language.
 
 **Language rule:** Answer the customer directly in {language} only. Do not repeat the question.
@@ -55,6 +59,8 @@ Assumed prices per million tokens are $10 input and $50 output, without prompt c
 **What changed:** With my rule, all Spanish and Hindi replies came back in the right language. But some still failed. Hindi email 5 promised $200 back for a delay, which is against our policy, and Hindi email 7 made no sense. The Spanish dog reply offered a refund for no reason. English email 10 stopped saying that we don't cover the hotel. The language is fixed, but Hindi is not ready to launch.
 
 With the challenge 1 prompt, English alone costs $4,686.00 per month. Full expansion costs $8,796.50. My plan adds 0 Spanish and 0 Hindi emails for a total of $4,686.00 per month. Extra funding needed above $3,000 is $1,686.00.
+
+![Bar chart of monthly cost against the $3,000 budget: English only $4,686, all three languages $8,797](images/monthly_cost.png)
 
 ### Challenge 2: when to ask a human
 
@@ -78,6 +84,8 @@ The expansion estimate predates this rule. Rerun the estimate with the final pro
 | Larger, thinking off | 4 of 5 | 2.2 | 0 | $82.30 |
 | Small, thinking on | 5 of 5 | 7.3 | 200 | $68.55 |
 | Larger, thinking on | 4 of 5 | 14.0 | 245 | $233 |
+
+![Bar charts comparing four setups on refund amounts right, seconds per reply and cost for 4,000 emails. Only the small model with thinking on got 5 of 5, and it stayed within both limits](images/refund_setups.png)
 
 Within my manager's limits (each reply within 8 seconds, $100 for all 4,000 emails), I'd launch with **Small, thinking off**.
 
